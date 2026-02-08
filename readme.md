@@ -1,35 +1,52 @@
-1) Objective
-Analyze Superstore orders to understand sales, profit drivers, discount impact, and returns.
+# 🛒 Superstore Sales & Profit Analytics (Python)
 
-2) Tools
-Python, Pandas, Matplotlib, Plotly, Streamlit
+## 📌 Project Overview
+This project analyzes retail order data from a superstore to uncover
+key insights related to sales performance, profit drivers, discount impact,
+and product returns.
 
-3) Steps you followed
+The goal is to support data-driven business decisions using Python-based
+analytics and visualization.
 
-Load Excel
+---
 
-Clean data (dates, returns, remove extra column, create ship_days)
+## 🧰 Tools & Technologies
+- Python
+- Pandas, NumPy
+- Matplotlib, Plotly
+- Streamlit
+- Jupyter Notebook
 
-EDA (KPIs, category/sub-category, trends, discount-profit, returns)
+---
 
-Dashboard in Streamlit
+## 📊 Key Analysis Performed
+- Data cleaning & feature engineering
+- Exploratory Data Analysis (EDA)
+- Sales & profit analysis by category and region
+- Discount vs profit impact analysis
+- Return rate analysis
+- Time-series trend analysis (monthly)
 
-4) Key Insights (example headings)
+---
 
-Top category by sales vs by profit
+## 📈 Dashboard
+An interactive Streamlit dashboard was created to visualize:
+- KPIs (Sales, Profit, Return Rate)
+- Monthly sales & profit trends
+- Category and sub-category performance
+- Discount impact on profitability
 
-Loss-making sub-categories
+---
 
-Discount threshold where profit becomes negative
+## 🔍 Key Insights
+- High discounts significantly reduce profit beyond a certain threshold
+- Some sub-categories generate high sales but incur losses
+- Certain regions and states are consistently loss-making
+- Return rates are higher for specific product categories
 
-Regions/states with high sales but low profit
+---
 
-Return rate patterns
-
-5) Conclusion / Recommendation
-
-Reduce high discounts on loss subcategories
-
-Focus marketing in regions with high profit margin
-
-Investigate return-heavy segments/products
+## 🚀 How to Run
+```bash
+pip install -r requirements.txt
+streamlit run app/dashboard.py
